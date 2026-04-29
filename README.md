@@ -1,16 +1,15 @@
-## Hi there 👋
+Hi, I'm Syed Zaid 👋
 
-<!--
-**syedzaid07/syedzaid07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science student at Impact College of Engineering
+📊 Aspiring Data Analyst | SQL • Excel • Python (learning)
 
-Here are some ideas to get you started:
+🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am a passionate Computer Science student with a strong interest in data analysis and problem-solving.
+I enjoy working with data, finding patterns, and turning raw information into meaningful insights.
+
+Currently, I am focusing on building skills in:
+
+SQL (data querying and database management)
+Excel (data cleaning, pivot tables, analysis)
+Python (basics for data analysis)
